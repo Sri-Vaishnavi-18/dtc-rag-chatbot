@@ -1,0 +1,6 @@
+```gitignore
+venv/
+__pycache__/
+*.faiss
+metadata_chunks.json
+.DS_Store

@@ -1,0 +1,47 @@
+[
+  {
+    "code": "P0300",
+    "title": "Random/Multiple Cylinder Misfire Detected",
+    "severity": "CRITICAL",
+    "system": "Powertrain / Engine",
+    "symptoms": "Engine shaking, loss of acceleration, flashing check engine light.",
+    "root_cause": "Faulty ignition coils, fouled spark plugs, low fuel pressure, or vacuum leaks.",
+    "action": "Inspect spark plug wear and ignition coil pack continuity immediately. Do not drive at high speed to prevent catalytic converter damage."
+  },
+  {
+    "code": "P0171",
+    "title": "System Too Lean (Bank 1)",
+    "severity": "HIGH",
+    "system": "Fuel & Air Metering",
+    "symptoms": "Rough idling, engine hesitation, reduced fuel efficiency.",
+    "root_cause": "Dirty Mass Air Flow (MAF) sensor, vacuum leak downstream of MAF, faulty fuel injector, or weak fuel pump.",
+    "action": "Clean MAF sensor with aerosol contact cleaner, check vacuum lines for dry rot, measure fuel rail pressure."
+  },
+  {
+    "code": "C0035",
+    "title": "Left Front Wheel Speed Sensor Circuit Malfunction",
+    "severity": "MEDIUM",
+    "system": "Chassis / ABS & Traction Control",
+    "symptoms": "ABS warning light illuminated, traction control disabled, pulsating brake pedal during light braking.",
+    "root_cause": "Damaged wheel speed sensor wiring harness, corroded connector pins, accumulation of metal debris on magnetic tone ring.",
+    "action": "Inspect left front wheel hub wiring harness for resistance specs (1.0-1.5k ohms). Clean tone ring with brake cleaner."
+  },
+  {
+    "code": "U0100",
+    "title": "Lost Communication With ECM/PCM 'A'",
+    "severity": "CRITICAL",
+    "system": "CAN Bus / Telematics & Network",
+    "symptoms": "Vehicle fails to crank, instrument cluster displays multiple error lights, telematics unit loses data stream.",
+    "root_cause": "Blown ECM main fuse, loose chassis ground terminal, CAN Bus high/low wire short to ground, or faulty main relay.",
+    "action": "Verify 12V supply to Engine Control Module pinouts, test CAN High/Low terminating resistance (60 ohms active across bus)."
+  },
+  {
+    "code": "P0420",
+    "title": "Catalyst System Efficiency Below Threshold (Bank 1)",
+    "severity": "MEDIUM",
+    "system": "Exhaust / Emissions",
+    "symptoms": "Check engine light illuminated, slight rotten egg odor from exhaust.",
+    "root_cause": "Exhaust leak upstream of catalytic converter, degraded oxygen sensor (O2), or contaminated catalyst core from prolonged misfires.",
+    "action": "Inspect upstream and downstream O2 sensor voltage oscillation waveforms using OBD scanner before replacing catalyst."
+  }
+]
